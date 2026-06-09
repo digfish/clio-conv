@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harptabs-abc"
+version = "0.1.0"
+description = "Convert simple harmonica harptabs notation files to ABC notation."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "clio-conv" }
+]
+license = { text = "MIT" }
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Text Processing"
+]
+
+[project.scripts]
+harptabs-to-abc = "harptabs_abc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

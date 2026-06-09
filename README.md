@@ -49,6 +49,20 @@ python -m harptabs_abc musica.harptab --midi musica.mid --play-midi
 
 Se usares `--play-midi` sem `--midi`, o programa cria um `.mid` ao lado do ficheiro de entrada.
 
+Tambem podes gerar MP3. Esta opcao sintetiza a melodia e usa `ffmpeg` para gravar o MP3, por isso o `ffmpeg` tem de estar instalado e disponivel no `PATH`:
+
+```powershell
+$env:PYTHONPATH="src"
+python -m harptabs_abc musica.harptab -o musica.abc --mp3 musica.mp3
+```
+
+Exemplo direto com um ficheiro na pasta `examples`:
+
+```powershell
+$env:PYTHONPATH="src"
+python -m harptabs_abc examples\anzol.harptab --mp3 examples\anzol.mp3
+```
+
 Saida ABC aproximada:
 
 ```abc
@@ -64,7 +78,7 @@ c d e f | g a b c'
 ## Opcoes principais
 
 ```powershell
-python -m harptabs_abc INPUT [-o OUTPUT] [--midi OUTPUT.mid] [--play-midi] [--title TITULO] [--key C] [--meter 4/4] [--unit 1/8] [--tempo 100]
+python -m harptabs_abc INPUT [-o OUTPUT] [--midi OUTPUT.mid] [--mp3 OUTPUT.mp3] [--play-midi] [--title TITULO] [--key C] [--meter 4/4] [--unit 1/8] [--tempo 100]
 ```
 
 `--key` define a tonalidade da harmonica e tambem a tonalidade ABC emitida. O mapa base e transposto a partir de uma harmonica em C.

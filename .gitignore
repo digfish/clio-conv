@@ -1,0 +1,14 @@
+src/harptabs_abc/__pycache__/__init__.cpython-314.pyc
+tests/__pycache__/test_audio.cpython-314.pyc
+src/harptabs_abc/__pycache__/__init__.cpython-314.pyc
+src/harptabs_abc/__pycache__/__init__.cpython-314.pyc
+src/harptabs_abc/__pycache__/__init__.cpython-314.pyc
+
+src/harptabs_abc/__pycache__/cli.cpython-314.pyc
+src/harptabs_abc/__pycache__/audio.cpython-314.pyc
+src/harptabs_abc/__pycache__/__init__.cpython-314.pyc
+*.mp3
+*.MP3
+*.pyc
+*.wav
+*.WAV
